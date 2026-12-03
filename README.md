@@ -4,7 +4,7 @@
 
 This fixes Meta's "This app is not approved for use" popup.
 
-Made by Phase2Interactive - contact the official account on \*\*Discord: Phase2Interactive\*\*
+Made by Phase2Interactive - contact the official account on **Discord: Phase2Interactive**
 
 <img width="1194" height="878" alt="image" src="https://github.com/user-attachments/assets/222470e9-ab25-4e08-b875-ee5777ccf862" />
 

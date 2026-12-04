@@ -1,8 +1,8 @@
 ## Quest app fixer by Phase2Interactive
 
-### Connects to your headset to let you play Pirated games.
+### Connects to your headset and removes the "This app is not approved for use" Meta error
 
-This fixes Meta's "This app is not approved for use" popup.
+The exact error message: "This app is not approved for use. It looks like you're trying to open XYZ, but the developer hasn't approved it. Download the approved version of this app from the Meta Horizon Store."
 
 Made by Phase2Interactive - contact the official account on **Discord: Phase2Interactive**
 
